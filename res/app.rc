@@ -1,0 +1,39 @@
+#include <winver.h>
+#include "../src/version.h"
+
+// App icon: res/make_icon.py.
+1 ICON "app.ico"
+2 ICON "app_light.ico"
+1 24 "app.manifest"
+
+// PawnIO's signed module for AMD processors (LGPL 2.1, github.com/namazso/PawnIO.Modules), for src/sensor_helper.cpp.
+AMDFAMILY17 RCDATA "AMDFamily17.bin"
+
+// The built-in UI languages: lang\*.txt joined by the build (see src/i18n.cpp).
+LANGS RCDATA "languages.txt"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION WB_VERSION_RESOURCE
+PRODUCTVERSION WB_VERSION_RESOURCE
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "PulseBar contributors"
+      VALUE "FileDescription", "PulseBar"
+      VALUE "InternalName", "PulseBar"
+      VALUE "LegalCopyright", "Copyright (C) 2026 PulseBar contributors"
+      VALUE "ProductName", "PulseBar"
+      VALUE "FileVersion", WB_VERSION_STRING
+      VALUE "ProductVersion", WB_VERSION_STRING
+      VALUE "OriginalFilename", "PulseBar.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

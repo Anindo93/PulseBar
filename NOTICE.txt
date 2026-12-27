@@ -1,0 +1,17 @@
+PulseBar 1.0.0 (December 2026)
+Source code: https://github.com/Anindo93/PulseBar
+
+PulseBar is free software under the GNU General Public License, version 3 (see LICENSE). It comes without any warranty.
+
+It is a modified version of BatteryHub 1.1.5 (formerly Wireless Battery), Copyright (C) 2026 BatteryHub contributors,
+https://github.com/krisgfx9/Wireless-Device-Battery-Monitor. PulseBar is not made or supported by them.
+Changed in December 2026: the system monitor (src/monitor.*, src/metrics.*, src/drive_info.*, src/sensor_helper.*, and its
+drawing in src/strip_view.cpp), a new name, icon and setup. Removed: the updater, the support request forms, the holiday extras,
+the Pixel and Christmas looks, and the Linux version.
+
+The choice of system readings follows TrafficMonitor (https://github.com/zhongyang219/TrafficMonitor). None of its code is used.
+
+Included programs and files:
+- HeadsetControl 4.3.0, GPL 3.0, https://github.com/Sapd/HeadsetControl
+- PawnIO setup 2.1.0, by namazso, https://github.com/namazso/PawnIO.Setup and https://github.com/namazso/PawnIO
+- AMDFamily17.bin from PawnIO.Modules, LGPL 2.1, https://github.com/namazso/PawnIO.Modules

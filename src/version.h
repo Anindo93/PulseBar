@@ -1,0 +1,9 @@
+#pragma once
+#define WB_VERSION_MAJOR 1
+#define WB_VERSION_MINOR 0
+#define WB_VERSION_PATCH 0
+#define WB_VERSION_RESOURCE 1,0,0,0
+#define WB_VERSION_STRING "1.0.0"
+#define WB_VERSION_WSTRING L"1.0.0"
+#define WB_BUILD_CHANNEL "dev"
+#define WB_OFFICIAL_RELEASE 0
